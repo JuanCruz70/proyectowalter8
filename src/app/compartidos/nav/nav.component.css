@@ -1,0 +1,54 @@
+/* Ícono al lado de PRODUCTOS */
+.icono-menu {
+  font-size: 20px;
+  color: white;
+  cursor: pointer;
+  margin-left: 5px;
+  transition: 0.2s ease;
+}
+
+.icono-menu:hover {
+  transform: scale(1.15);
+}
+
+/* MENÚ DESPLEGABLE ESTILO FOTO */
+.menu-desplegable {
+  position: absolute;
+  top: 45px;
+  left: 0;
+  width: 210px;
+  background: linear-gradient(180deg, #e3b5b5, #edd2d2);
+  border-radius: 15px;
+  padding: 10px 0;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.4);
+  animation: fadeIn 0.25s ease-out;
+  z-index: 999;
+}
+
+/* ÍTEMS */
+.item-menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 18px;
+  font-size: 16px;
+  color: #000;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  transition: 0.15s ease;
+}
+
+.item-menu:hover {
+  background: rgba(255, 255, 255, 0.35);
+}
+
+/* Último ítem sin borde */
+.item-menu:last-child {
+  border-bottom: none;
+}
+
+/* Animación */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: translateY(0); }
+}

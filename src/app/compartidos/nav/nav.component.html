@@ -1,0 +1,114 @@
+<nav class="navbar navbar-expand-lg navbar-dark shadow-sm" style="background-color: #ff0000;">
+  <div class="container-fluid">
+
+    <!-- BOTÓN RESPONSIVE -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+
+      <!-- MENÚ CENTRAL -->
+      <ul class="navbar-nav mx-auto fw-bold">
+
+        <li class="nav-item">
+          <a class="nav-link text-white" routerLink="/inicio">INICIO</a>
+        </li>
+
+        <!-- PRODUCTOS + BOTÓN DESPLEGABLE -->
+        <li class="nav-item d-flex align-items-center position-relative">
+
+          <!-- BOTON A /productos -->
+          <a class="nav-link text-white" routerLink="/productos">PRODUCTOS</a>
+
+          <!-- ÍCONO que abre el menú -->
+          <i class="bi bi-grid-3x3-gap-fill icono-menu"
+             (click)="toggleMenu()"></i>
+
+          <!-- MENÚ DESPLEGABLE -->
+          <div class="menu-desplegable" *ngIf="menuAbierto">
+
+            <div class="item-menu" (click)="irA('/productos')">
+              <span>Opciones</span>
+              <i class="bi bi-app"></i>
+            </div>
+
+            <div class="item-menu" (click)="irA('/productos/hamburguesas')">
+              <span>Hamburguesas</span>
+              <i class="bi bi-app"></i>
+            </div>
+
+            <div class="item-menu" (click)="irA('/productos/milanesas')">
+              <span>Milanesas</span>
+              <i class="bi bi-app"></i>
+            </div>
+
+            <div class="item-menu" (click)="irA('/productos/lomos')">
+              <span>Lomos</span>
+              <i class="bi bi-app"></i>
+            </div>
+
+            <div class="item-menu" (click)="irA('/productos/panchos')">
+              <span>Panchos</span>
+              <i class="bi bi-app"></i>
+            </div>
+
+            <div class="item-menu" (click)="irA('/productos/pizzas')">
+              <span>Pizzas</span>
+              <i class="bi bi-app"></i>
+            </div>
+
+            <div class="item-menu" (click)="irA('/productos/postres')">
+              <span>Postres</span>
+              <i class="bi bi-app"></i>
+            </div>
+
+            <div class="item-menu" (click)="irA('/productos/desayunos')">
+              <span>Desayunos/Meriendas</span>
+              <i class="bi bi-app"></i>
+            </div>
+
+          </div>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link text-white" routerLink="/ofertas">OFERTAS</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link text-white" routerLink="/novedades">NOVEDADES</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link text-white" routerLink="/contacto">CONTACTO</a>
+        </li>
+
+      </ul>
+
+      <!-- LOGIN, CARRITO, FAVORITOS -->
+      <ul class="navbar-nav d-flex align-items-center">
+
+        <li class="nav-item">
+          <a class="nav-link text-white" routerLink="/iniciarSesion">Iniciar Sesión</a>
+        </li>
+
+        <li class="nav-item position-relative ms-3">
+          <a class="nav-link text-white" routerLink="/carrito">
+            <i class="bi bi-cart-fill fs-5"></i>
+            <span class="badge bg-dark position-absolute top-0 start-100 translate-middle"
+              *ngIf="cantidadProductos > 0">{{ cantidadProductos }}</span>
+          </a>
+        </li>
+
+        <li class="nav-item ms-3">
+          <a class="nav-link text-white" routerLink="/favoritos">
+            <i class="bi bi-heart-fill fs-5"></i>
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+  </div>
+</nav>

@@ -1,0 +1,41 @@
+.titulo {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 28px;
+  color: #fff;
+}
+
+.contenedor {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.card {
+  background: #222;
+  border-radius: 10px;
+  padding: 15px;
+  width: 250px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.precio {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+  font-size: 20px;
+  color: #4caf50;
+}

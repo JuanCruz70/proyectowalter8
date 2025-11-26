@@ -1,0 +1,10 @@
+<h2 class="titulo">Productos: {{ categoria | titlecase }}</h2>
+
+<div class="contenedor">
+  <div *ngFor="let p of productos" class="card">
+    <img [src]="p.imagen" alt="{{ p.nombre }}">
+    <h3>{{ p.nombre }}</h3>
+    <p>{{ p.descripcion }}</p>
+    <span class="precio">$ {{ p.precio }}</span>
+  </div>
+</div>
